@@ -48358,5 +48358,25 @@
     "name": "Zydus Wellness Limited",
     "updated": "2026-12-03",
     "source": "yfinance"
+  },
+  "PNBGILTS": {
+    "pe": 7.49,
+    "pb": 0.8,
+    "roe": 11.18,
+    "roce": 0.71,
+    "de": 1382.5,
+    "mcap": 1440.98,
+    "revenue": 389.87,
+    "profit": 192.43,
+    "eps": 10.69,
+    "div_yield": 249.0,
+    "52w_high": 99.8,
+    "52w_low": 58.6,
+    "beta": 0.48,
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "name": "PNB Gilts Ltd.",
+    "updated": "2026-12-06",
+    "source": "yfinance"
   }
 }
